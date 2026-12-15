@@ -5,6 +5,9 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,9 +30,18 @@ jobs:
       - name: Build with Gradle
         run: ./gradlew build
 
-      - name: Guardar o .jar pronto
+      - name: Guardar o .jar como artefato
         uses: actions/upload-artifact@v4
         with:
           name: StarOS-jar
           path: build/libs/*.jar
           if-no-files-found: error
+
+      - name: Publicar o .jar em Releases
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.0.${{ github.run_number }}" build/libs/*.jar \
+            --title "Star-OS build ${{ github.run_number }}" \
+            --notes "Mod Star-OS para Minecraft 1.21.1 NeoForge. Baixe o .jar abaixo e coloque na pasta mods."
