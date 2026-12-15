@@ -277,7 +277,7 @@ public class Rom {
             try (SevenZFile sevenZFile =
                     SevenZFile.builder()
                             .setFile(file)
-                            .setMaxMemoryLimitKiB(MAX_SEVEN_Z_MEMORY_KIB)
+                            .setMaxMemoryLimitKb(MAX_SEVEN_Z_MEMORY_KIB)
                             .get()) {
                 SevenZArchiveEntry selected = null;
                 String selectedName = null;

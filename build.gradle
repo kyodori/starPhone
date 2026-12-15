@@ -139,19 +139,17 @@ dependencies {
     // funcoes web do celular e do computador. Fica em ./libs e NAO e embutido no jar do mod.
     implementation files("libs/mcef-neoforge-2.1.6-1.21.1.jar")
 
-    // Necessarios so para compilar o nucleo do emulador (coffee-gb). O jogo ja fornece
-    // guava, commons-io e slf4j; o suporte a arquivos .7z nao e usado.
-    compileOnly 'org.apache.commons:commons-compress:1.27.1'
+    // Necessario so para compilar o nucleo do emulador (coffee-gb). O jogo ja fornece
+    // guava, commons-io, commons-compress e slf4j.
     compileOnly 'org.jetbrains:annotations:24.0.1'
 
     // Testes do emulador (rodam sem o Minecraft)
     testImplementation platform('org.junit:junit-bom:5.10.2')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
-    testCompileOnly 'org.apache.commons:commons-compress:1.27.1'
     testCompileOnly 'org.jetbrains:annotations:24.0.1'
     testImplementation 'com.google.guava:guava:32.1.2-jre'
-    testImplementation 'commons-io:commons-io:2.15.1'
+    testImplementation 'commons-io:commons-io:2.16.1'
     testImplementation 'org.slf4j:slf4j-api:2.0.9'
     testRuntimeOnly 'org.jetbrains:annotations:24.0.1'
 

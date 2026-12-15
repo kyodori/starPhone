@@ -268,7 +268,7 @@ public final class SevenZArchiveWorker {
             return SevenZFile.builder()
                     .setSeekableByteChannel(channel)
                     .setDefaultName(snapshot.getFileName().toString())
-                    .setMaxMemoryLimitKiB(Rom.MAX_SEVEN_Z_MEMORY_KIB)
+                    .setMaxMemoryLimitKb(Rom.MAX_SEVEN_Z_MEMORY_KIB)
                     .get();
         } catch (IOException | RuntimeException | Error failure) {
             try {
