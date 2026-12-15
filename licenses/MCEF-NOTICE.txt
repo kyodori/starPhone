@@ -1,0 +1,5 @@
+MCEF (Minecraft Chromium Embedded Framework) 2.1.6-1.21.1
+Autor: ds58 / CinemaMod  -  https://github.com/CinemaMod/mcef
+Licenca: LGPL-2.1-only
+O arquivo libs/mcef-neoforge-2.1.6-1.21.1.jar e distribuido sem modificacoes, como
+mod separado. O codigo-fonte esta disponivel no endereco acima.

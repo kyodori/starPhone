@@ -1,6 +1,8 @@
 package com.starphone.mod.item;
 
 import com.starphone.mod.StarPhoneMod;
+import com.starphone.mod.block.ModBlocks;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -21,10 +23,10 @@ public class ModItems {
             new Item.Properties().stacksTo(1)
     );
 
-    // Notebook (modelo 3D feito no Blockbench). Por enquanto e so um item;
-    // as funcoes dele entram nas proximas versoes.
-    public static final DeferredItem<Item> LAPTOP = ITEMS.registerSimpleItem(
+    // Item do notebook: ao usar, coloca o bloco do notebook no chao.
+    public static final DeferredItem<BlockItem> LAPTOP = ITEMS.registerSimpleBlockItem(
             "laptop",
-            new Item.Properties().stacksTo(1)
+            ModBlocks.LAPTOP,
+            new Item.Properties()
     );
 }

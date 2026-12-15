@@ -93,3 +93,10 @@ Versao 0.1 alpha: celular com tela inicial do Star-OS (apps e bateria em desenvo
 # stop your mod loading on the server for example.
 #[features.${mod_id}]
 #openGLVersion="[3.2,)"
+
+# MCEF: biblioteca de navegador (Chromium) usada pelas funcoes web do celular e do computador.
+[[dependencies.${mod_id}]]
+    modId="mcef"
+    type="required"
+    ordering="AFTER"
+    side="CLIENT"

@@ -1,5 +1,6 @@
 package com.starphone.mod;
 
+import com.starphone.mod.block.ModBlocks;
 import com.starphone.mod.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.bus.api.IEventBus;
@@ -24,6 +25,7 @@ public class StarPhoneMod {
 
     public StarPhoneMod(IEventBus modEventBus) {
         // Registra os itens do mod (o celular) no barramento de eventos.
+        ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
 
         // Adiciona o celular na aba criativa "Ferramentas e Utilitários".

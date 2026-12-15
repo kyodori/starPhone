@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "starphone:block/laptop"
+    },
+    "facing=east": {
+      "model": "starphone:block/laptop",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "starphone:block/laptop",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "starphone:block/laptop",
+      "y": 270
+    }
+  }
+}
