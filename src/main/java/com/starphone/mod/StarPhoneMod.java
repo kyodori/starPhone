@@ -33,6 +33,7 @@ public class StarPhoneMod {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
             event.accept(ModItems.STAR_PHONE);
+            event.accept(ModItems.LAPTOP);
         }
     }
 }

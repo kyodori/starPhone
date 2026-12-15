@@ -20,4 +20,11 @@ public class ModItems {
             StarPhoneItem::new,
             new Item.Properties().stacksTo(1)
     );
+
+    // Notebook (modelo 3D feito no Blockbench). Por enquanto e so um item;
+    // as funcoes dele entram nas proximas versoes.
+    public static final DeferredItem<Item> LAPTOP = ITEMS.registerSimpleItem(
+            "laptop",
+            new Item.Properties().stacksTo(1)
+    );
 }
