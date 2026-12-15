@@ -1,25 +1,13 @@
+# StarTech
 
-Installation information
-=======
+Mod para Minecraft 1.21.1 (NeoForge) que adiciona tecnologia funcional ao jogo:
+celulares com o sistema **Star-OS**, computadores e outros dispositivos eletronicos.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+**Versao atual: 0.1.0-alpha**
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+## Estado atual
+- Celular (Star Phone) com a tela inicial do Star-OS
+- Icones de apps e indicador de bateria (ainda em desenvolvimento)
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
-
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
-
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+## Download
+Baixe o .jar mais recente na pagina de [Releases](../../releases/latest) e coloque na pasta `mods`.

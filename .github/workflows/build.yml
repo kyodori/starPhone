@@ -42,6 +42,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "v1.0.${{ github.run_number }}" build/libs/*.jar \
-            --title "Star-OS build ${{ github.run_number }}" \
-            --notes "Mod Star-OS para Minecraft 1.21.1 NeoForge. Baixe o .jar abaixo e coloque na pasta mods."
+          gh release create "v0.1.0-alpha.${{ github.run_number }}" build/libs/*.jar \
+            --title "StarTech 0.1.0-alpha (build ${{ github.run_number }})" \
+            --notes "StarTech 0.1 alpha para Minecraft 1.21.1 NeoForge. Baixe o .jar abaixo e coloque na pasta mods."

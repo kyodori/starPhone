@@ -46,7 +46,9 @@ displayName="${mod_name}" #mandatory
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Star-OS: celular funcional com sistema operacional proprio.
+StarTech adiciona tecnologia funcional ao Minecraft: celulares com o sistema Star-OS, computadores e outros dispositivos eletronicos.
+
+Versao 0.1 alpha: celular com tela inicial do Star-OS (apps e bateria em desenvolvimento).
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
